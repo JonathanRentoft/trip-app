@@ -1,0 +1,20 @@
+/* App.css */
+.main-container {
+  display: flex; /* Gør at børnene (listen og detaljer) står side om side */
+  gap: 20px;
+  padding: 20px;
+}
+
+.trip-list {
+  flex: 1; /* Tag 1 del af pladsen */
+  border-right: 1px solid #ccc;
+  padding-right: 20px;
+}
+
+.trip-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
